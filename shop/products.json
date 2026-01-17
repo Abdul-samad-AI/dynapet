@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Dog Food",
+    "animal": "dog",
+    "category": "food",
+    "description": "High-quality balanced dog food...",
+    "rating": 4.5,
+    "images": ["../assets/item1.jpg", "../assets/item2.jpg", "../assets/item3.jpg"],
+    "variants": [
+      { "size": "Small (1kg)", "price": 20 },
+      { "size": "Medium (5kg)", "price": 70 },
+      { "size": "Large (10kg)", "price": 120 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Cat Kibble",
+    "animal": "cat",
+    "category": "food",
+    "description": "Nutritious crunchy kibble...",
+    "rating": 4.2,
+    "images": ["../assets/item4.jpg", "../assets/item5.jpg"],
+    "variants": [
+      { "size": "Small (1kg)", "price": 18 },
+      { "size": "Large (5kg)", "price": 60 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Bird Toy",
+    "animal": "birds",
+    "category": "toys",
+    "description": "Colorful hanging toy for birds.",
+    "rating": 4.8,
+    "images": ["../assets/item6.jpg"],
+    "variants": [
+      { "size": "One Size", "price": 15 }
+    ]
+  }
+]

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Pet Place</title>
+  <link rel="stylesheet" href="../shop/shop.css">
+</head>
+<body>
+  <!-- Navigation -->
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <a href="../index.html" class="brand-link">
+        <img src="../assets/shop_logo.png" alt="Site Logo" class="site-logo" />
+      </a>
+    </div>
+
+    <button id="navToggle" class="nav-toggle" aria-label="Open menu">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="../blog/blog.html">Blog</a></li>
+      <li><a href="cart.html" class="cart-link">Cart <span id="cartCount">0</span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<script>
+  // Small nav script (place near end of body if not already present)
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle?.addEventListener('click', () => links.classList.toggle('open'));
+    // update cart count if shop.js already updates localStorage cart
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    document.getElementById('cartCount').textContent = cart.reduce((s,i)=> s + (i.quantity||0), 0);
+  });
+</script>
+
+ 
+  <!-- Header -->
+  <header id="shop-header">
+    <div class="section__container">
+      <h1>Pet Shop</h1>
+      <p>Find the best products for your pets!</p>
+    </div>
+  </header>
+
+  <!-- Filter Section -->
+  <section class="section__container filter__container">
+    <h2>Filter Products</h2>
+    <div class="filters">
+      <select id="animalFilter">
+  <option value="all">All Animals</option>
+  <option value="dog">Dog</option>
+  <option value="cat">Cat</option>
+  <option value="birds">Birds</option>
+  <option value="small">Small Animals</option>
+</select>
+
+<select id="categoryFilter">
+  <option value="all">All Categories</option>
+  <option value="food">Food</option>
+  <option value="toys">Toys</option>
+  <option value="clothes">Clothes</option>
+  <option value="accessories">Accessories</option>
+  <option value="others">Others</option>
+</select>
+
+    </div>
+  </section>
+
+
+<!-- Cart Popup Modal -->
+<div id="cartPopup" class="cart-popup" style="display:none">
+  <div class="cart-popup-content">
+    <span id="closePopup" class="popup-close">&times;</span>
+    <h2>✅ Added to Cart</h2>
+    <div id="popupProduct" class="popup-product"></div>
+    <h3>You may also like</h3>
+    <div id="popupSuggestions" class="popup-suggestions"></div>
+    <div class="popup-actions">
+      <a href="cart.html" class="btn primary">View Cart</a>
+      <a href="checkout.html" class="btn">Checkout</a>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Product Grid -->
+  <section class="section__container">
+    <div id="productGrid" class="products"></div>
+  </section>
+
+  <!-- Product Detail (hidden initially) -->
+  <section id="productDetail" class="product-detail" style="display:none;"></section>
+  <script src="shop.js"></script>
+
+</body>
+</html>

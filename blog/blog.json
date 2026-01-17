@@ -1,0 +1,27 @@
+[
+  {
+    "title": "10 Essential Tips for First-Time Dog Owners",
+    "image": "../assets/item1.jpg",
+    "excerpt": "Owning a dog is exciting, but it comes with responsibility. Here are 10 tips to help you start right...",
+    "link": "https://www.aspca.org/pet-care/dog-care/general-dog-care"
+  },
+  {
+    "title": "How to Keep Your Cat Happy Indoors",
+    "image": "../assets/item2.jpg",
+    "excerpt": "Cats love exploring, but indoor cats need special care to stay active and happy...",
+    "link": "https://www.humanesociety.org/resources/keeping-your-cat-happy-indoors"
+  },
+  {
+    "title": "Best Foods for Small Pets (Hamsters, Rabbits & More)",
+    "image": "../assets/item3.jpg",
+    "excerpt": "Small pets need balanced nutrition too. Here’s what to feed rabbits, hamsters, and guinea pigs...",
+    "link": "https://www.petmd.com/exotic/nutrition/best-foods-small-pets"
+  },
+   {
+    "title": "Top 10 Daily Pet Care Tips Every Owner Should Know",
+    "image": "../assets/blog1.png",
+    "excerpt": "Daily pet care is essential for ensuring the health, happiness, and longevity of your furry companion. From providing...",
+    "link": "https://www.rpets.in/articles/2183/top-10-daily-pet-care-tips-every-owner-should-know"
+  }
+]
+ 

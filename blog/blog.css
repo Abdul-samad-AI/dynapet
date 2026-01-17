@@ -1,0 +1,147 @@
+.blog-header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f7f7f7;
+}
+
+.blog-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.blog-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.blog-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 15px;
+}
+
+.blog-content h3 {
+  margin: 0 0 10px;
+}
+
+.blog-content p {
+  color: #555;
+}
+
+.blog-readmore {
+  display: inline-block;
+  margin-top: 10px;
+  color: #4caf50;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.blog-readmore:hover {
+  text-decoration: underline;
+}
+/* Ensure navbar is always clickable */
+.nav {
+  position: relative;
+  z-index: 1000;
+}
+
+.nav__links a {
+  pointer-events: auto; /* force links to be clickable */
+}
+
+.site-logo{ width:300px; 
+    align-items: center;
+     display: block;   /* removes inline gap */
+  margin: 0;   
+  justify-content: flex-start; /* push logo left */
+  padding: 0.1rem 0.5rem o.5rem 0rem; /* top right bottom left */
+}
+.nav__links a:hover {
+  background: hsl(266, 87%, 91%);   /* change text color */
+  transform: translateY(-2px); /* slight lift */
+}
+
+#shop-header p {
+  margin: 0 auto;
+  max-width: 459px;      /* keeps text readable, not too wide */
+  color: #555;   
+  font-size: x-large;        /* optional softer color */
+}
+
+/* Center the whole filter section */
+.filter__container {
+  text-align: center;
+  margin: 2rem auto;
+}
+
+/* Center the filters horizontally */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;              /* space between dropdowns */
+  margin-top: 1rem;
+}
+
+/* Style the dropdowns */
+.filters select {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;        /* increase text size */
+  border-radius: 8px;     /* rounded edges */
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover + focus effect */
+.filters select:hover,
+.filters select:focus {
+  border-color: #06b6d4;
+  box-shadow: 0 0 8px rgba(6,182,212,0.3);
+}
+@media (max-width: 600px) {
+  .filters {
+    flex-direction: column;
+    align-items: center;
+  }
+  .filters select {
+    width: 80%;   /* makes dropdowns stretch a bit */
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+}
+.products {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}

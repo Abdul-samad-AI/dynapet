@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Signup | Pet Place</title>
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <div class="auth-container">
+    <h2 id="formTitle">Login</h2>
+    
+    <!-- Login Form -->
+    <div id="loginForm">
+      <input type="text" id="loginUsername" placeholder="Username" required />
+      <input type="password" id="loginPassword" placeholder="Password" required />
+      <button onclick="loginUser()">Login</button>
+
+      <div class="social-login">
+        <p>Or login with</p>
+        <button class="google-btn"><img src="assets/google.png" alt=""> Google</button>
+        <button class="facebook-btn"><img src="assets/facebook.png" alt=""> Facebook</button>
+      </div>
+
+      <div class="switch">Don’t have an account? <a onclick="showSignup()">Signup</a></div>
+    </div>
+
+    <!-- Signup Form -->
+    <div id="signupForm" style="display:none;">
+      <input type="text" id="signupUsername" placeholder="Choose Username" required />
+      <input type="password" id="signupPassword" placeholder="Choose Password" required />
+      <button onclick="signupUser()">Signup</button>
+
+      <div class="switch">Already have an account? <a onclick="showLogin()">Login</a></div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
